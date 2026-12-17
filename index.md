@@ -2,13 +2,13 @@
 layout: home
 title: "Jiecheng Lu"
 description: >
-  Ph.D. candidate in Machine Learning at Georgia Tech’s School of Industrial and Systems Engineering. I study how sequence models read context, store knowledge, and update their own weights.
+  Ph.D. candidate in Machine Learning at Georgia Tech. I study how sequence models read context, store knowledge, and update their own weights.
 permalink: /
 # The hero: the role line under the name, and the statement that the attention
 # map decodes word by word (one token per word). In the statement, "~" joins
 # words that never break apart, and "^" joins words that stay on one line on
 # wide screens, so lines break between phrases rather than inside them.
-role: "Ph.D. candidate in [Machine Learning](https://ml.gatech.edu/) at Georgia Tech’s [H. Milton Stewart School of Industrial and Systems Engineering (ISyE)](https://www.isye.gatech.edu/), advised by [Prof. Shihao Yang](https://www.isye.gatech.edu/users/shihao-yang){: .nw}."
+role: "Ph.D. candidate in [Machine Learning](https://ml.gatech.edu/) at [Georgia Tech](https://www.gatech.edu/), advised by [Prof. Shihao Yang](https://www.isye.gatech.edu/users/shihao-yang){: .nw}."
 job_market: "I’m on the 2026–27 academic job market for a tenure-track faculty position."
 statement: "I^work^on^how^sequence~models read~context,^store~knowledge, and~rewrite^their~own~weights, toward~self-improving^LLMs, agents,^and~AGI."
 # The research section: one paragraph on the thread through the work, and for
@@ -23,4 +23,4 @@ research:
 
 A language model can use new information as soon as it appears in a prompt. I study <span class="nw">parametric memory</span> to understand how a model can keep what it learns <span class="nw">in its weights</span> and use it after the context ends.
 
-I began by studying what attention and dynamic MLPs can express in language models and time-series forecasters under a fixed compute budget. My work has led to <span class="nw">10 papers</span> accepted or published at ICLR, ICML, and NeurIPS, including <span class="nw">9 as first author</span> and <span class="nw">1 as corresponding author</span>.
+I began by studying what attention and dynamic MLPs can express in language models and time-series forecasters under a fixed compute budget. Since 2024, I have had <a href="{{ '/publications/' | relative_url }}" class="nw">12 papers</a> accepted at ICLR, ICML, and NeurIPS, including <span class="nw">9 as first author</span> and 2 as <span class="nw">last and corresponding author</span>.

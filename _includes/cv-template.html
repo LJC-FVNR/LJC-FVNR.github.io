@@ -60,7 +60,7 @@
     </ol>
   </div>
   {% endfor %}
-  <p class="legend">* Corresponding author.</p>
+  <p class="legend">* Last and corresponding author.</p>
 </section>
 {% endif %}
 
@@ -161,7 +161,7 @@
 
 {% if cv.work.size > 0 %}
 <section class="section" aria-labelledby="cv-work">
-  <div class="section-head"><h2 id="cv-work">Professional experience</h2></div>
+  <div class="section-head"><h2 id="cv-work">Research and professional experience</h2></div>
   <div class="list">
     {% for w in cv.work %}
     <div class="row">
@@ -178,11 +178,11 @@
 
 {% if cv.patents.size > 0 %}
 <section class="section" aria-labelledby="cv-patents">
-  <div class="section-head"><h2 id="cv-patents">Selected patents</h2></div>
+  <div class="section-head"><h2 id="cv-patents">Patents and published applications</h2></div>
   <div class="list is-tight patents">
     {% for patent in cv.patents %}
     <div class="row">
-      <span class="what">{{ patent.title }}</span>
+      <span class="what">{{ patent.title }} <span class="muted">· {{ patent.status }}</span></span>
       <span class="when">{% if patent.url %}<a href="{{ patent.url }}">{{ patent.number }}</a>{% else %}{{ patent.number }}{% endif %}</span>
     </div>
     {% endfor %}

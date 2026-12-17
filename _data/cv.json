@@ -4,7 +4,7 @@
     "email": "jlu414@gatech.edu",
     "phone": "+1 470-929-4016",
     "website": "https://ljc-fvnr.github.io/",
-    "summary": "I am a Ph.D. candidate in Machine Learning at Georgia Tech, based in the H. Milton Stewart School of Industrial and Systems Engineering (ISyE) and advised by Shihao Yang. I develop architectures and learning methods for foundation models and scientific sequence data. My work has led to 10 papers accepted or published at ICLR, ICML, and NeurIPS, including 9 as first author and 1 as corresponding author.",
+    "summary": "I am a Ph.D. candidate in Machine Learning at Georgia Tech, advised by Shihao Yang. I develop architectures and learning methods for foundation models and scientific sequence data. Since 2024, I have had 12 papers accepted at ICLR, ICML, and NeurIPS (9 as first author, 2 as last and corresponding author).",
     "location": {
       "address": "",
       "postalCode": "",
@@ -20,8 +20,19 @@
       }
     ]
   },
-  "research_interests": "Parametric memory and continual learning; LLM self-improvement; agentic AI; foundation models and LLM pretraining; efficient and expressive sequence modeling; latent and in-context reasoning; time series analysis.",
+  "research_interests": "Parametric memory and continual learning; LLM self-improvement; agentic AI; foundation models and LLM pretraining; efficient and expressive sequence modeling; latent and in-context reasoning; time series analysis; data science for health.",
   "work": [
+    {
+      "company": "Georgia Institute of Technology",
+      "position": "Doctoral research in machine learning",
+      "location": "Atlanta, GA",
+      "startDate": "Aug. 2023",
+      "endDate": "Present",
+      "summary": "",
+      "highlights": [
+        "I pretrain 3–7B language models from scratch and post-train models up to 32B across multiple Slurm clusters with H100, H200, and B200 GPUs. I optimize our models with CUDA and Triton kernels."
+      ]
+    },
     {
       "company": "Tencent Medical AI Lab (JARVIS Lab)",
       "position": "Data Scientist Intern",
@@ -30,7 +41,7 @@
       "endDate": "Jul. 2022",
       "summary": "",
       "highlights": [
-        "Developed deep learning and statistical models for medical insurance forecasting and epidemic monitoring. Filed six patents as first inventor and delivered forecasting tools for medical facilities in four cities, processing up to 10 million data points a day."
+        "Led the development of models for medical insurance forecasting and epidemic monitoring. Delivered systems that processed up to 10 million data points daily for medical facilities in four cities."
       ]
     },
     {
@@ -73,8 +84,7 @@
       "advisor": "Shihao Yang",
       "location": "Atlanta, GA",
       "gpa": null,
-      "courses": [],
-      "home_school": "H. Milton Stewart School of Industrial and Systems Engineering (ISyE)"
+      "courses": []
     },
     {
       "institution": "Georgia Institute of Technology",
@@ -106,8 +116,15 @@
     {
       "id": "sequence",
       "name": "NextGen sequence modeling",
-      "note": "LLM pretraining, efficient and expressive attention, and dynamic MLPs",
+      "note": "LLM pretraining, post-training, and expressive attention",
       "items": [
+        {
+          "name": "Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models",
+          "authors": "Miao Li, Hanyang Jiang, Hengyu Fu, Baihe Huang, Yating Liu, Yuhang Cai, Changkun Guan, Zhongzhu Chen, Jiecheng Lu, Michael A. Boateng, Pascal Van Hentenryck",
+          "publisher": "ICLR 2027",
+          "releaseDate": "2027",
+          "website": "/publication/2027-match-the-canvas"
+        },
         {
           "name": "HyperMLP: An Integrated Perspective for Sequence Modeling",
           "authors": "Jiecheng Lu, Shihao Yang",
@@ -135,7 +152,7 @@
     {
       "id": "dynamics",
       "name": "Attention meets dynamical systems",
-      "note": "VAR/ARMA attention and symplectic position encoding beyond RoPE",
+      "note": "Autoregressive structure and symplectic attention",
       "items": [
         {
           "name": "StretchTime: Adaptive Time Series Forecasting via Symplectic Attention",
@@ -164,8 +181,15 @@
     {
       "id": "forecasting",
       "name": "Forecasting for real-world decisions",
-      "note": "In-context, multivariate, and distribution-valued time series",
+      "note": "Multivariate, spatial, and distributional forecasting",
       "items": [
+        {
+          "name": "Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting",
+          "authors": "Vinh Pham, Jevon Twitty, Shihao Yang, Jiecheng Lu*",
+          "publisher": "ICLR 2027",
+          "releaseDate": "2027",
+          "website": "/publication/2027-spatial-as-refinement"
+        },
         {
           "name": "CAST: Causal Anchored Simplex Transport for Distribution-Valued Time Series",
           "authors": "Jiecheng Lu, Jieqi Di, Runhua Wu, Yuwei Zhou",
@@ -290,46 +314,58 @@
     {
       "title": "Scaling Zero-Sum Linear Attention for Cross-Modal Foundation Models",
       "funder": "NVIDIA Academic Grant",
-      "role": "awarded project",
+      "role": "Project team member",
       "date": "Apr. 2026 - Sep. 2026"
     },
     {
       "title": "Advanced Transformer-based Models for Long-term Time Series Forecasting",
       "funder": "NSF ACCESS Program",
-      "role": "awarded project",
+      "role": "Project team member",
       "date": "Sep. 2025 - Sep. 2026"
     }
   ],
   "leadership_service": [
     {
       "title": "Research leadership and mentoring",
-      "description": "Since fall 2024, I have led a team of Georgia Tech undergraduates working on sequence modeling. For StretchTime (ICML 2026), I mentored the paper’s undergraduate first authors and served as its last and corresponding author.",
+      "description": "Since fall 2024, I have led an undergraduate research team at Georgia Tech. As last and corresponding author of <a href=\"/publication/2026-stretchtime\">StretchTime</a>, I guided its two undergraduate first authors through experiment design and writing. I also worked with Vinh Pham and Jevon Twitty on <a href=\"/publication/2027-spatial-as-refinement\">Spatial-as-Refinement</a>.",
       "mentees": [
         {
           "name": "Yubin Kim",
           "url": "https://openreview.net/profile?id=~Yubin_Kim4",
-          "papers": "ZeroS (NeurIPS 2025), StretchTime (ICML 2026); 1 ICLR 2027 submission",
+          "papers": [
+            {"name": "ZeroS", "venue": "NeurIPS 2025", "url": "/publication/2025-zeros"},
+            {"name": "StretchTime", "venue": "ICML 2026", "url": "/publication/2026-stretchtime"}
+          ],
           "outcome": "now Ph.D. student in OR, MIT",
           "outcome_url": "https://www.linkedin.com/in/yubin-kim-yk04/"
         },
         {
           "name": "Viresh Pati",
           "url": "https://openreview.net/profile?id=~Viresh_Pati1",
-          "papers": "ZeroS (NeurIPS 2025), StretchTime (ICML 2026); 1 ICLR 2027 submission",
+          "papers": [
+            {"name": "ZeroS", "venue": "NeurIPS 2025", "url": "/publication/2025-zeros"},
+            {"name": "StretchTime", "venue": "ICML 2026", "url": "/publication/2026-stretchtime"}
+          ],
           "outcome": "now Ph.D. student in CS, UPenn",
           "outcome_url": "https://www.linkedin.com/in/viresh-pati/"
         },
         {
           "name": "Jevon Twitty",
           "url": "https://openreview.net/profile?id=~Jevon_Twitty1",
-          "papers": "StretchTime (ICML 2026); 3 ICLR 2027 submissions",
+          "papers": [
+            {"name": "StretchTime", "venue": "ICML 2026", "url": "/publication/2026-stretchtime"},
+            {"name": "Spatial-as-Refinement", "venue": "ICLR 2027", "url": "/publication/2027-spatial-as-refinement"}
+          ],
           "outcome": "undergraduate, graduating 2027",
           "outcome_url": "https://www.linkedin.com/in/jevon-twitty-4a13a928b/"
         },
         {
           "name": "Vinh Pham",
           "url": "https://openreview.net/profile?id=~Vinh_Pham1",
-          "papers": "StretchTime (ICML 2026); 3 ICLR 2027 submissions",
+          "papers": [
+            {"name": "StretchTime", "venue": "ICML 2026", "url": "/publication/2026-stretchtime"},
+            {"name": "Spatial-as-Refinement", "venue": "ICLR 2027", "url": "/publication/2027-spatial-as-refinement"}
+          ],
           "outcome": "undergraduate, graduating 2028",
           "outcome_url": "https://www.linkedin.com/in/vinh-pham-hien-16a53326b/"
         }
@@ -337,7 +373,7 @@
     },
     {
       "title": "Teaching and course design",
-      "description": "Independent instructor for ISyE 4031 Regression and Forecasting at Georgia Tech in Summer 2026: three sections (one in person, two online), 58 students in 28 project teams. Participant in Georgia Tech's Tech to Teaching program; completed CETL 8717 Course Design for Higher Education.",
+      "description": "I taught three sections of ISyE 4031 Regression and Forecasting at Georgia Tech in summer 2026, one in person and two online. I guided 58 students in 28 teams through their final projects and served as lead graduate teaching assistant in fall 2026. I also completed CETL 8717 Course Design for Higher Education through Georgia Tech’s Tech to Teaching program.",
       "links": [
         {
           "label": "Final Project Showcase",
@@ -371,7 +407,7 @@
     {
       "title": "CDC FluSight",
       "date": "Fall 2024 - Present",
-      "description": "Since fall 2024, I have submitted weekly forecasts of influenza hospital admissions for all U.S. states to CDC FluSight, the national influenza forecasting program. The forecasts appear under the model name Gatech-ensemble_prob.",
+      "description": "Since fall 2024, I have submitted weekly forecasts of influenza hospitalizations for every U.S. state. As of December 17, 2026, our model, <a href=\"https://github.com/gatech-isye-yanglab/flucast\">Gatech-ensemble_prob</a>, <a href=\"https://reichlab.io/flusight-dashboard/eval.html\">ranked first on all eight error metrics</a> among 31 models evaluated on the same 1,768 targets in the 2026–27 season.",
       "paper": {
         "role": "Co-author",
         "title": "Multi-season evaluation and analysis of categorical trend forecasts of influenza hospital admissions in the United States",
@@ -384,31 +420,37 @@
   "patents": [
     {
       "number": "CN115114345B",
+      "status": "Granted",
       "title": "Feature Representation Extraction for Time-Series Data",
       "url": "https://patents.google.com/patent/CN115114345B/en"
     },
     {
       "number": "CN114358186B",
+      "status": "Granted",
       "title": "Data Processing for Attention-Based Time-Series Forecasting",
       "url": "https://patents.google.com/patent/CN114358186B/en"
     },
     {
       "number": "CN115130656B",
+      "status": "Granted",
       "title": "Training an Anomaly Detection Model for Time-Series Data",
       "url": "https://patents.google.com/patent/CN115130656B/en"
     },
     {
       "number": "CN114676176B",
+      "status": "Granted",
       "title": "Interpretable Time-Series Forecasting",
       "url": "https://patents.google.com/patent/CN114676176B/en"
     },
     {
       "number": "CN117010542A",
+      "status": "Published application",
       "title": "Multi-Source Multimodal Data Prediction",
       "url": "https://patents.google.com/patent/CN117010542A/en"
     },
     {
       "number": "CN117012347A",
+      "status": "Published application",
       "title": "Medical Data Generation from Unordered Inputs",
       "url": "https://patents.google.com/patent/CN117012347A/en"
     }

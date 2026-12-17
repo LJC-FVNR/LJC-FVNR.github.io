@@ -50,12 +50,6 @@
 - id: preprints
   title: Preprints
   items:
-  - title: 'Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models'
-    authors: Miao Li, Hanyang Jiang, Hengyu Fu, Baihe Huang, Yating Liu, Yuhang Cai, Changkun Guan, Zhongzhu Chen, Jiecheng Lu, Michael
-      A. Boateng, Pascal Van Hentenryck
-    venue: arXiv:2610.18001
-    year: 2026
-    url: https://arxiv.org/abs/2610.18001
   - title: 'Beyond Similarity: Temporal Operator Attention for Time Series Analysis'
     authors: Jevon Twitty, Vinh Pham, Nitiwith Rotchanarak, Viresh Pati, Yubin Kim, Shihao Yang, Jiecheng Lu
     venue: arXiv:2605.11287
