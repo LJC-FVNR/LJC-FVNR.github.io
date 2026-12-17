@@ -425,8 +425,12 @@ a.title:hover { text-decoration-color: var(--ink); }
    line is hidden and only the ones between items show */
 .cv-tags { --sep: 25px; display: flex; flex-wrap: wrap; margin: 0 0 0 calc(-1 * var(--sep)); padding: 0; list-style: none; clip-path: inset(0 0 0 var(--sep)); color: var(--ink); }
 .cv-tags li { white-space: nowrap; }
-@media (max-width: 640px) { .cv-tags li { white-space: normal; } }
 .cv-tags li::before { content: ""; display: inline-block; width: 1px; height: 0.9em; margin: 0 12px; background: var(--line); vertical-align: -0.1em; }
+@media (max-width: 640px) {
+  .cv-tags { display: grid; grid-template-columns: minmax(0, 1fr); row-gap: 4px; margin-left: 0; clip-path: none; }
+  .cv-tags li { white-space: normal; text-wrap: pretty; }
+  .cv-tags li::before { display: none; }
+}
 .patents .when a { color: var(--muted); }
 
 /* ---------- footer ---------- */
