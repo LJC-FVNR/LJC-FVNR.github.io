@@ -116,15 +116,8 @@
     {
       "id": "sequence",
       "name": "NextGen sequence modeling",
-      "note": "LLM pretraining, post-training, and expressive attention",
+      "note": "LLM architectures, expressive attention, and dynamic MLPs",
       "items": [
-        {
-          "name": "Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models",
-          "authors": "Miao Li, Hanyang Jiang, Hengyu Fu, Baihe Huang, Yating Liu, Yuhang Cai, Changkun Guan, Zhongzhu Chen, Jiecheng Lu, Michael A. Boateng, Pascal Van Hentenryck",
-          "publisher": "ICLR 2027",
-          "releaseDate": "2027",
-          "website": "/publication/2027-match-the-canvas"
-        },
         {
           "name": "HyperMLP: An Integrated Perspective for Sequence Modeling",
           "authors": "Jiecheng Lu, Shihao Yang",
@@ -138,14 +131,23 @@
           "publisher": "ICLR 2026",
           "releaseDate": "2026",
           "website": "https://openreview.net/forum?id=vjQnKToCnV",
-          "summary": "Introduces Free Energy Mixer (FEM), which interprets attention scores as a prior and performs a free-energy readout for channel-wise selective retrieval without increasing asymptotic complexity."
+          "summary": "Introduces Free Energy Mixer (FEM), which interprets attention scores as a prior and performs a free-energy readout for channel-wise selective retrieval without increasing asymptotic complexity.",
+          "publication_path": "/publication/2026-free-energy-mixer"
         },
         {
           "name": "ZeroS: Zero-Sum Linear Attention for Efficient Transformers",
           "authors": "Jiecheng Lu, Xu Han, Yan Sun, Viresh Pati, Yubin Kim, Siddhartha Somani, Shihao Yang",
           "publisher": "NeurIPS 2025 Spotlight",
           "releaseDate": "2025",
-          "website": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1363163299a172662dcf0c0f9932acf6-Abstract-Conference.html"
+          "website": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1363163299a172662dcf0c0f9932acf6-Abstract-Conference.html",
+          "publication_path": "/publication/2025-zeros"
+        },
+        {
+          "name": "Match the Canvas, Not Just the Answer: Predictability-Aware SFT for Diffusion Language Models",
+          "authors": "Miao Li, Hanyang Jiang, Hengyu Fu, Baihe Huang, Yating Liu, Yuhang Cai, Changkun Guan, Zhongzhu Chen, Jiecheng Lu, Michael A. Boateng, Pascal Van Hentenryck",
+          "publisher": "ICLR 2027",
+          "releaseDate": "2027",
+          "website": "/publication/2027-match-the-canvas"
         }
       ]
     },
@@ -167,14 +169,16 @@
           "authors": "Jiecheng Lu, Shihao Yang",
           "publisher": "ICML 2025",
           "releaseDate": "2025",
-          "website": "https://proceedings.mlr.press/v267/lu25r.html"
+          "website": "https://proceedings.mlr.press/v267/lu25r.html",
+          "publication_path": "/publication/2025-linear-transformers-as-var"
         },
         {
           "name": "WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting",
           "authors": "Jiecheng Lu, Xu Han, Yan Sun, Shihao Yang",
           "publisher": "ICML 2025",
           "releaseDate": "2025",
-          "website": "https://proceedings.mlr.press/v267/lu25d.html"
+          "website": "https://proceedings.mlr.press/v267/lu25d.html",
+          "publication_path": "/publication/2025-wave"
         }
       ]
     },
@@ -202,21 +206,24 @@
           "authors": "Jiecheng Lu, Yan Sun, Shihao Yang",
           "publisher": "ICLR 2025",
           "releaseDate": "2025",
-          "website": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c699878945bbc2380ea9f421337bea93-Abstract-Conference.html"
+          "website": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/c699878945bbc2380ea9f421337bea93-Abstract-Conference.html",
+          "publication_path": "/publication/2025-in-context-time-series-predictor"
         },
         {
           "name": "CATS: Enhancing Multivariate Time Series Forecasting by Constructing Auxiliary Time Series as Exogenous Variables",
           "authors": "Jiecheng Lu, Xu Han, Yan Sun, Shihao Yang",
           "publisher": "ICML 2024",
           "releaseDate": "2024",
-          "website": "https://proceedings.mlr.press/v235/lu24d.html"
+          "website": "https://proceedings.mlr.press/v235/lu24d.html",
+          "publication_path": "/publication/2024-cats"
         },
         {
           "name": "ARM: Refining Multivariate Forecasting with Adaptive Temporal-Contextual Learning",
           "authors": "Jiecheng Lu, Xu Han, Shihao Yang",
           "publisher": "ICLR 2024",
           "releaseDate": "2024",
-          "website": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/9fc291fef2f9607a46777d367f900a15-Abstract-Conference.html"
+          "website": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/9fc291fef2f9607a46777d367f900a15-Abstract-Conference.html",
+          "publication_path": "/publication/2024-arm"
         }
       ]
     }

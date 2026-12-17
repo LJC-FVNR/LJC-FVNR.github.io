@@ -3,6 +3,14 @@
   {% if page.research.intro %}<p class="section-lede">{{ page.research.intro }}</p>{% endif %}
   {% for group in site.data.cv.publication_groups %}
     {% assign pubs = site.publications | where: 'category', 'conferences' | where: 'selected', true | where: 'area', group.id | sort: 'date' | reverse %}
+    {% comment %} Follow the CV order and append any selected papers awaiting a CV entry. {% endcomment %}
+    {% assign ordered_paths = '' | split: ',' %}
+    {% for entry in group.items %}
+      {% assign paper_path = entry.publication_path | default: entry.website %}
+      {% assign ordered_paths = ordered_paths | push: paper_path %}
+    {% endfor %}
+    {% assign selected_paths = pubs | map: 'url' %}
+    {% assign ordered_paths = ordered_paths | concat: selected_paths | uniq %}
     <div class="area a{{ forloop.index }}" id="area-{{ group.id }}">
       <div class="area-head">
         <h3>{{ group.name }}</h3>
@@ -11,7 +19,10 @@
         {% if now %}<p class="area-now">{{ now }}</p>{% endif %}
       </div>
       <ol class="pubs">
-        {% for post in pubs %}<li>{% include pub-item.html post=post h='h4' %}</li>{% endfor %}
+        {% for paper_path in ordered_paths %}
+          {% assign post = pubs | where: 'url', paper_path | first %}
+          {% if post %}<li>{% include pub-item.html post=post h='h4' %}</li>{% endif %}
+        {% endfor %}
       </ol>
     </div>
   {% endfor %}
