@@ -334,7 +334,7 @@
   "leadership_service": [
     {
       "title": "Research leadership and mentoring",
-      "description": "Since fall 2024, I have led an undergraduate research team at Georgia Tech. As last and corresponding author of <a href=\"/publication/2026-stretchtime\">StretchTime</a>, I guided its two undergraduate first authors through experiment design and writing. I also worked with Vinh Pham and Jevon Twitty on <a href=\"/publication/2027-spatial-as-refinement\">Spatial-as-Refinement</a>.",
+      "description": "Since fall 2024, I have led an undergraduate research team at Georgia Tech. As last and corresponding author of <a href=\"/publication/2026-stretchtime\">StretchTime</a>, I mentored Yubin Kim and Viresh Pati in experimental design and scientific writing. I also worked with Vinh Pham and Jevon Twitty on <a href=\"/publication/2027-spatial-as-refinement\">Spatial-as-Refinement</a>.",
       "mentees": [
         {
           "name": "Yubin Kim",
@@ -414,7 +414,7 @@
     {
       "title": "CDC FluSight",
       "date": "Fall 2024 - Present",
-      "description": "Since fall 2024, I have submitted weekly forecasts of influenza hospitalizations for every U.S. state. As of December 17, 2026, our model, <a href=\"https://github.com/gatech-isye-yanglab/flucast\">Gatech-ensemble_prob</a>, <a href=\"https://reichlab.io/flusight-dashboard/eval.html\">ranked first on all eight error metrics</a> among 31 models evaluated on the same 1,768 targets in the 2026–27 season.",
+      "description": "Each flu season since fall 2024, I have submitted weekly forecasts of influenza hospitalizations for every U.S. state. I developed the method behind <a href=\"https://github.com/gatech-isye-yanglab/flucast\">Gatech-ensemble_prob</a>, which <a href=\"https://reichlab.io/flusight-dashboard/eval.html\">ranked first on all eight error metrics</a> among 31 models evaluated on the same 1,768 targets in the 2026–27 season through December 12 (checked December 17, 2026).",
       "paper": {
         "role": "Co-author",
         "title": "Multi-season evaluation and analysis of categorical trend forecasts of influenza hospital admissions in the United States",
@@ -450,16 +450,16 @@
       "url": "https://patents.google.com/patent/CN114676176B/en"
     },
     {
+      "number": "CN117012347B",
+      "status": "Granted",
+      "title": "Medical Data Generation from Unordered Inputs",
+      "url": "https://patents.google.com/patent/CN117012347B/en"
+    },
+    {
       "number": "CN117010542A",
       "status": "Published application",
       "title": "Multi-Source Multimodal Data Prediction",
       "url": "https://patents.google.com/patent/CN117010542A/en"
-    },
-    {
-      "number": "CN117012347A",
-      "status": "Published application",
-      "title": "Medical Data Generation from Unordered Inputs",
-      "url": "https://patents.google.com/patent/CN117012347A/en"
     }
   ],
   "teaching": [
