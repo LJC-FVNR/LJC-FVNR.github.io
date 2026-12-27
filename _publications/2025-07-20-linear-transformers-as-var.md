@@ -12,6 +12,7 @@ paperpdf: "https://raw.githubusercontent.com/mlresearch/v267/main/assets/lu25r/l
 arxiv: "https://arxiv.org/abs/2502.07244"
 poster: "/files/posters/2025-icml-samovar-poster.pdf"
 code: "https://github.com/LJC-FVNR/Structural-Aligned-Mixture-of-VAR"
+slides: "/files/slides/SAMoVAR-ICML-2025.pdf"
 selected: true
 excerpt: "Shows that a linear attention layer can be interpreted as a dynamic VAR; proposes SAMoVAR to realign multi‑layer Transformers with autoregressive forecasting for improved interpretability and accuracy."
 tags: [Time Series Forecasting, Linear Attention, Vector Autoregression]

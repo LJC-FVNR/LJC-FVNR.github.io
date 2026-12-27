@@ -12,6 +12,7 @@
   {% if p.code %}<a href="{{ p.code }}"{% if include.class %} class="btn"{% endif %}>Code</a>{% endif %}
   {% if p.poster %}<a href="{{ p.poster | relative_url }}"{% if include.class %} class="btn"{% endif %}>Poster</a>{% endif %}
   {% if p.posterurl %}<a href="{{ p.posterurl }}"{% if include.class %} class="btn"{% endif %}>Poster page</a>{% endif %}
-  {% if p.slides %}<a href="{{ p.slides | relative_url }}"{% if include.class %} class="btn"{% endif %}>Slides</a>{% endif %}
+  {% if p.slides %}<a href="{{ p.slides | relative_url }}" type="application/pdf" aria-label="Slides (PDF) for {{ p.title | escape }}"{% if include.class %} class="btn"{% endif %}>Slides (PDF)</a>{% endif %}
+  {% if p.conference_slides %}<a href="{{ p.conference_slides | relative_url }}"{% if include.class %} class="btn"{% endif %}>Conference slides</a>{% endif %}
   {% if p.bibtex %}<a href="{{ p.bibtex | relative_url }}"{% if include.class %} class="btn"{% endif %}>BibTeX</a>{% endif %}
 </p>
