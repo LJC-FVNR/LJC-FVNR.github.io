@@ -24,13 +24,13 @@
   "work": [
     {
       "company": "Georgia Institute of Technology",
-      "position": "Doctoral research in machine learning",
+      "position": "Graduate Researcher",
       "location": "Atlanta, GA",
       "startDate": "Aug. 2023",
       "endDate": "Present",
       "summary": "",
       "highlights": [
-        "I pretrain 3–7B language models from scratch and post-train models up to 32B across multiple Slurm clusters with H100, H200, and B200 GPUs. I optimize our models with CUDA and Triton kernels."
+        "Pretrained 3–7B language models from scratch and post-trained models up to 32B on NVIDIA H100, H200, and B200 GPUs across multiple Slurm clusters. Developed custom CUDA and Triton kernels to accelerate sequence modeling operations."
       ]
     },
     {
